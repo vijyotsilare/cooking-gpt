@@ -1,0 +1,26 @@
+﻿# Python environments and cache
+venv/
+venv311/
+venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Model files and recipe data (host separately)
+models/
+data/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

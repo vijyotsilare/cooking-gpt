@@ -1,0 +1,25 @@
+
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# PyTorch with CUDA 12.1
+torch==2.3.0
+torchvision==0.18.0
+torchaudio==2.3.0
+
+# HuggingFace Libraries
+transformers>=4.40.0
+peft>=0.11.0
+trl>=0.8.6
+accelerate>=0.30.0
+datasets>=2.19.0
+
+# RAG and Embeddings
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+
+# UI and Data
+gradio>=4.31.0
+pandas>=2.2.2
+numpy<2.0.0
+safetensors
+
